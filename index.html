@@ -10,16 +10,45 @@
 </head>
 <body id="home">
 <header><a class="brand" href="index.html"><img src="logo.svg" alt="">CodeCraft</a>
-<nav><a href="#services">Services</a>
+<nav><a href="#builder">Project brief</a><a href="#services">Services</a>
 <a href="#Portfolio">Work</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
 <a href="https://semiragebremikael.github.io/portfolio/#projects">← Portfolio</a></nav></header>
 <main>
-<section class="hero"><div><small>CodeCraft Consulting</small>
-<h1>Design for the web.</h1><p>From a first sketch to a responsive storefront, explore how we bring content, layout and code together.</p>
-<div class="actions"><a class="button" href="#Portfolio">Explore work →</a></div></div>
-<img src="imgs/work-04.jpg" alt="Responsive web layouts on multiple screens" fetchpriority="high"></section><section id="services"><h2>Services</h2><div class="grid">
+<section class="hero" id="studio">
+<div><small>● &nbsp; CodeCraft &nbsp; / &nbsp; Design studio</small>
+<h1>Shape your<br>next <em>site.</em></h1>
+<p>Choose a visual direction and see it come to life. Save a brief to share with your developer.</p>
+<div class="actions"><a href="#builder" class="button">Build my brief ↓</a><a href="#Portfolio">View work</a></div>
+</div>
+<div class="stage">
+<div class="screen">
+<div class="browserbar"><span>● ● ●</span><span>Live preview</span><span>01</span></div>
+<div id="mock">
+<div class="row between"><b id="brandName">Forma</b><span aria-hidden="true">●●●</span></div>
+<div class="mockBody"><div><strong id="headline">Objects for everyday living.</strong><span id="mockCTA">Shop collection →</span></div>
+<svg viewBox="0 0 220 230" aria-hidden="true"><defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="currentColor"/><stop offset="1" stop-color="#131622"/></linearGradient></defs>
+<g fill="none" stroke="url(#glass)" stroke-width="16" transform="translate(110 115)"></g></svg></div>
+</div></div>
+<div class="row between selector"><span>Palette</span><div class="row" id="themes"></div></div>
+</div></section>
+<section class="split" id="builder"><div>
+<small>01 &nbsp; / &nbsp; Project settings</small><h2>Design your brief</h2>
+<label>Brand name<input id="client" type="text" maxlength="36" placeholder="Forma"></label>
+<div class="split fields"><label>Website type<select id="type"><option>Online store</option><option>Portfolio</option><option>Business site</option></select></label>
+<label>Page count<input type="range" min="1" max="20" value="5" id="pages"></label></div>
+<fieldset><legend>Include in the project</legend>
+<label><input type="checkbox" value="Content editing"> Content editing</label>
+<label><input type="checkbox" value="Booking calendar"> Booking calendar</label>
+<label><input type="checkbox" value="Additional language"> Additional language</label></fieldset>
+</div>
+<div class="brief"><small>02 &nbsp; / &nbsp; Summary</small><h3 id="clientSummary"></h3>
+<p id="scope" aria-live="polite"></p><p id="addons"></p>
+<div class="row" id="choices"></div>
+<div class="actions"><button class="button" id="export">Download brief ↓</button><a href="#studio">See preview ↑</a></div>
+<p class="hint">A text file for your own use. Nothing is submitted.</p></div></section>
+<section id="services"><h2>Services</h2><div class="grid">
 <article><h3>Web design</h3><p>Turn a list of features into a clear path through your site.</p></article>
 <article><h3>Development</h3><p>Build responsive pages with semantic HTML, CSS and JavaScript.</p></article>
 <article><h3>Site maintenance</h3><p>Review links, update content and check layouts across screen sizes.</p></article></div></section><section id="Portfolio"><h2>Work gallery</h2><div class="split">
